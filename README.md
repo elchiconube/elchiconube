@@ -1,10 +1,10 @@
 ## Oscar Bustos - @elchiconube 👨‍💻 ⛰️
 
-Frontend Developer with 14+ years of experience driving growth in both start-ups and multinational corporations — from defining scalable architectures for long-term applications to leading cross-functional teams and optimizing development processes.
+Frontend Developer with 14+ years of experience across start-ups and multinational corporations — from defining scalable architectures to leading cross-functional teams and optimizing development processes.
 
-I've led frontend teams at companies like marketgoo, urbanData Analytics, and BTS, and contributed as a senior engineer at FCM Travel and BQ Educación, where I currently work on SmartBooQs, an educational platform for schools. My focus is component-based architecture, testing strategy, and mentoring — always working closely with design and product to ship user-centered solutions.
+My focus is component-based architecture, testing strategy, and mentoring — always working closely with design and product to ship user-centered solutions. I actively integrate AI tooling into my workflow to accelerate development without sacrificing code quality.
 
-I'm also a self-taught developer at heart, with a background as an associate professor at U-tad, and I run [Faedo Digital](https://faedodigital.com) as a side venture.
+Self-taught developer at heart, with a background as an associate professor at U-tad, and I run [Faedo Digital](https://faedodigital.com) as a side venture.
 
 ### 💬 Ask me about...
 
@@ -13,7 +13,6 @@ I'm also a self-taught developer at heart, with a background as an associate pro
 - ♟️ Chess
 - 🕹️ Videogames
 - 🍳 Cooking
-- 🤖 Gadgets
 
 ### ⌨️ My Tech Stack
 
@@ -31,6 +30,6 @@ I'm also a self-taught developer at heart, with a background as an associate pro
 ### 📫 Get in touch!
 
 <p>
-  <a href="https://linkedin.com/in/TU-USUARIO" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="My LinkedIn"></a>
+  <a href="https://linkedin.com/in/oscarbustos" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="My LinkedIn"></a>
   <a href="https://twitter.com/elchiconube" target="_blank"><img src="https://img.shields.io/badge/-@elchiconube-1da1f2?style=for-the-badge&logo=twitter&logoColor=white" alt="My Twitter"></a>
 </p>
